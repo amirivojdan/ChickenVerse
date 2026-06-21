@@ -25,7 +25,9 @@ ChickenDet is a COCO-format dataset for **object detection** and **instance segm
 
 ChickenAct is a video classification dataset for **broiler behavior recognition**. It contains **15,250 short single-bird video clips** spanning **15 welfare-relevant behavior classes** (e.g., eating, drinking, walking, resting, preening, dust bathing). Clips were generated automatically via a detect-track-crop pipeline built on a ChickenDet-finetuned RT-DETRv2 detector and a Norfair tracker, then manually labeled through a lightweight annotation interface. Each clip is stored as an MP4 file at the source frame rate, organized into per-class folders.
 
-[ChickenAct preview](ChickenAct.mp4)
+
+https://github.com/user-attachments/assets/01ddf09b-962c-4c3e-a70c-004564f02543
+
 
 | Split     | Clips      | Classes |
 |:----------|-----------:|--------:|
