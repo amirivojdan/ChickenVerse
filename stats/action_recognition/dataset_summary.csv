@@ -1,0 +1,13 @@
+metric,value
+total clips,15250
+num classes,15
+num farms,5
+video clips,15250
+frame-folder clips,0
+mean clip length (frames),49.2
+median clip length,38
+min length,2
+max length,197
+most common class,resting
+least common class,pooping
+imbalance ratio (max/min),9.3

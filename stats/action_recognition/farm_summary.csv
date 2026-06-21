@@ -1,0 +1,6 @@
+farm,total_clips,num_classes,dominant_class,mean_clip_frames
+F01,2848,14,resting,57.5
+F02,2924,15,walking,45.0
+F03,3092,15,resting,41.0
+F04,3182,15,resting,36.0
+F05,3204,15,feeding,66.8
