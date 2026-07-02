@@ -2,7 +2,7 @@
 
 **ChickenVerse** is a large-scale, openly released dataset for computer vision in broiler welfare monitoring. It covers imagery and video from five poultry facilities and includes two complementary sub-datasets, **ChickenDet** and **ChickenAct**, each with recommended train/val/test splits and evaluation protocols.
 
-> **Paper:** *ChickenVerse: A Large-Scale Multi-Task Dataset for Chicken Detection, Segmentation, and Behavior Recognition* | A. Amirivojdan et al., University of Tennessee.
+> **Paper:** *ChickenVerse: An Open Large-Scale Multi-Task Dataset for Chicken Detection, Segmentation, and Behavior Recognition* | A. Amirivojdan et al., University of Tennessee.
 
 ---
 
