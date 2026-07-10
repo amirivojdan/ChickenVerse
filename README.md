@@ -1,4 +1,7 @@
-# ChickenVerse
+# ChickenVerse 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20672799.svg)](https://doi.org/10.5281/zenodo.20672799)
+
 
 **ChickenVerse** is a large-scale, openly released dataset for computer vision in broiler welfare monitoring. It covers imagery and video from five poultry facilities and includes two complementary sub-datasets, **ChickenDet** and **ChickenAct**, each with recommended train/val/test splits and evaluation protocols.
 
