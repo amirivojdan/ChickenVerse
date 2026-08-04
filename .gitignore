@@ -1,0 +1,15 @@
+.venv
+output
+Dataset/
+datasets/
+RawVideos/
+models/
+code/yolo_dataset/
+code/yolo_dataset/labels/
+code/yolo_seg_dataset/
+
+
+*.txt
+
+# Model weights
+*.pt
