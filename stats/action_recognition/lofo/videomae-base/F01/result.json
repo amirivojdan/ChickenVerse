@@ -1,0 +1,16 @@
+{
+  "model": "videomae-base",
+  "type": "hf",
+  "held_out_farm": "F01",
+  "params_M": 86.25,
+  "frames": 16,
+  "img_size": 224,
+  "epochs": 8,
+  "train_time_s": 4405.3,
+  "n_train": 10541,
+  "n_val": 1861,
+  "n_test": 2848,
+  "classes_in_test": 14,
+  "test_acc": 0.5643,
+  "test_macro_f1": 0.4769
+}

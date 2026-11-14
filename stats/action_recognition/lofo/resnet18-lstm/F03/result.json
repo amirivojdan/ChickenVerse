@@ -1,0 +1,16 @@
+{
+  "model": "resnet18-lstm",
+  "type": "cnn_lstm",
+  "held_out_farm": "F03",
+  "params_M": 12.76,
+  "frames": 16,
+  "img_size": 224,
+  "epochs": 8,
+  "train_time_s": 1696.5,
+  "n_train": 10334,
+  "n_val": 1824,
+  "n_test": 3092,
+  "classes_in_test": 15,
+  "test_acc": 0.4243,
+  "test_macro_f1": 0.3194
+}

@@ -13,3 +13,12 @@ code/yolo_seg_dataset/
 
 # Model weights
 *.pt
+!requirements.txt
+
+# local working folders (annotation-agreement server with credentials, detection audit data)
+ChickenActAgreement/
+ChickenDetAudit/
+
+# smoke-test outputs and run logs
+smoke_test/
+*.log

@@ -1,0 +1,21 @@
+# Python packages for the ChickenVerse notebooks.
+# Versions are those of the environment used for the leave-one-farm-out runs reported in the paper
+# (Python 3.12, CUDA, single NVIDIA DGX Spark). Install the torch/torchvision build that matches your CUDA version.
+torch==2.12.1
+torchvision==0.27.1
+transformers==5.12.0
+timm==1.0.27
+torchcodec==0.14.0
+av==17.1.0
+opencv-python==4.13.0.92
+scikit-learn==1.9.0
+numpy==2.4.6
+pandas==3.0.3
+matplotlib==3.11.0
+tqdm==4.68.2
+ultralytics==8.4.70
+pycocotools==2.0.11
+pyyaml==6.0.3
+adjustText==1.4.0
+papermill==2.7.0
+ipykernel==7.3.0

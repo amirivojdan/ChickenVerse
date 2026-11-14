@@ -1,6 +1,6 @@
-farm,total_clips,num_classes,dominant_class,mean_clip_frames
-F01,2848,14,resting,57.5
-F02,2924,15,walking,45.0
-F03,3092,15,resting,41.0
-F04,3182,15,resting,36.0
-F05,3204,15,feeding,66.8
+paper_farm,release_prefix,farm,clips,classes,dominant_class,mean_clip_frames
+F01,F05,"Research pens, JARTU, University of Tennessee",3204,15,feeding,66.8
+F02,F01,Commercial broiler research farm,2848,14,resting,57.5
+F03,F02,Commercial broiler breeder farm,2924,15,walking,45.0
+F04,F03,Commercial broiler house near Cleveland,3092,15,resting,41.0
+F05,F04,"Research pens, JARTU, University of Tennessee",3182,15,resting,36.0

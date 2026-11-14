@@ -1,0 +1,5 @@
+model,type,params (M),frames,folds done,train time per fold (h),pooled acc,pooled macro-F1,fold acc mean,fold acc std,fold macro-F1 mean,fold macro-F1 std,random-split acc,random-split macro-F1
+vjepa2,hf,375.32,16,5,6.6,0.7319,0.7017,0.7304,0.0623,0.6589,0.0833,0.8977,0.8867
+timesformer,hf,121.27,8,5,2.17,0.6012,0.548,0.5974,0.1466,0.5113,0.14,0.8881,0.866
+videomae-base,hf,86.25,16,5,1.25,0.5877,0.5369,0.5848,0.0917,0.5026,0.102,0.8606,0.843
+resnet18-lstm,cnn_lstm,12.76,16,5,0.46,0.3701,0.3075,0.366,0.1188,0.2724,0.0795,0.778,0.7193

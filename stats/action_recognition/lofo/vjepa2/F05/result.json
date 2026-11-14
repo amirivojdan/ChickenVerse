@@ -1,0 +1,16 @@
+{
+  "model": "vjepa2",
+  "type": "hf",
+  "held_out_farm": "F05",
+  "params_M": 375.32,
+  "frames": 16,
+  "img_size": 256,
+  "epochs": 8,
+  "train_time_s": 24150.8,
+  "n_train": 10239,
+  "n_val": 1807,
+  "n_test": 3204,
+  "classes_in_test": 15,
+  "test_acc": 0.8159,
+  "test_macro_f1": 0.7562
+}

@@ -1,0 +1,4 @@
+split,clips,resting,feeding,preening,walking,drinking,stretching,standing,litter_pecking,running,litter_scratching,dust_bathing,head_scratching,body_shaking,wing_flapping,defecation
+train,10674,1693,1346,1341,1061,961,842,610,600,441,404,371,350,246,226,182
+val,2288,363,289,288,227,206,180,131,129,94,86,80,75,53,48,39
+test,2288,363,289,288,227,206,180,131,129,94,87,79,75,53,48,39

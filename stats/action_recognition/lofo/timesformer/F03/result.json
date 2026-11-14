@@ -1,0 +1,16 @@
+{
+  "model": "timesformer",
+  "type": "hf",
+  "held_out_farm": "F03",
+  "params_M": 121.27,
+  "frames": 8,
+  "img_size": 224,
+  "epochs": 8,
+  "train_time_s": 7664.0,
+  "n_train": 10334,
+  "n_val": 1824,
+  "n_test": 3092,
+  "classes_in_test": 15,
+  "test_acc": 0.6274,
+  "test_macro_f1": 0.5655
+}

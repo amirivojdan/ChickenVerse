@@ -1,13 +1,14 @@
 metric,value
 total clips,15250
-num classes,15
-num farms,5
-video clips,15250
-frame-folder clips,0
+classes,15
+farms,5
 mean clip length (frames),49.2
-median clip length,38
-min length,2
-max length,197
+median clip length (frames),38
+min clip length (frames),2
+max clip length (frames),197
 most common class,resting
-least common class,pooping
+least common class,defecation
 imbalance ratio (max/min),9.3
+random split train clips,10674
+random split val clips,2288
+random split test clips,2288
