@@ -1,12 +1,12 @@
-# ChickenVerse: An Open Large-Scale Dataset for Chicken Detection, Segmentation, and Behavior Recognition
+# ChickenVerse: An open large-scale dataset for Chicken detection, segmentation, and behavior recognition
 
 [![Download Dataset](https://img.shields.io/badge/Download-Dataset-blue?logoColor=white)](https://zenodo.org/records/20672799)
-[![Read Paper](https://img.shields.io/badge/Read-Paper-orange)](https://doi.org/10.2139/ssrn.7232911)
+[![Read Paper](https://img.shields.io/badge/Read-Paper-orange)](https://doi.org/10.1016/j.compag.2026.112771)
 
 
 **ChickenVerse** is a large-scale, openly released dataset for computer vision in broiler welfare monitoring. It covers imagery and video from five poultry farms and comprises two complementary datasets, **ChickenDet** and **ChickenAct**, each with an evaluation protocol that measures transfer to unseen farms.
 
-> A. Amirivojdan et al., University of Tennessee. An earlier version of the paper is available as an [SSRN preprint](https://doi.org/10.2139/ssrn.7232911).
+> Published in *Computers and Electronics in Agriculture*, volume 259 (March 2027), article 112771. Read the [published paper](https://doi.org/10.1016/j.compag.2026.112771) and see the [citation](#citation) below.
 
 The data are released on Zenodo ([10.5281/zenodo.20672799](https://doi.org/10.5281/zenodo.20672799)); all counts in this README and in the paper refer to that release.
 
@@ -138,3 +138,24 @@ for model in ['vjepa2', 'timesformer', 'videomae-base', 'resnet18-lstm']:
 This dataset is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 You are free to share and adapt the data for non-commercial purposes, provided you give appropriate credit and distribute any derivatives under the same license.
+
+---
+
+## Citation
+
+If you use ChickenVerse in your research, please cite the published paper:
+
+Amirivojdan, A., Nasiri, A., Badgujar, C. M., Zhao, Y., Hawkins, S., & Gan, H. (2027). ChickenVerse: An open large-scale dataset for Chicken detection, segmentation, and behavior recognition. *Computers and Electronics in Agriculture, 259*, 112771. [https://doi.org/10.1016/j.compag.2026.112771](https://doi.org/10.1016/j.compag.2026.112771)
+
+```bibtex
+@article{amirivojdan2027chickenverse,
+  title = {{ChickenVerse}: An open large-scale dataset for {Chicken} detection, segmentation, and behavior recognition},
+  author = {Amirivojdan, Ahmad and Nasiri, Amin and Badgujar, Chetan M. and Zhao, Yang and Hawkins, Shawn and Gan, Hao},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {259},
+  pages = {112771},
+  year = {2027},
+  doi = {10.1016/j.compag.2026.112771},
+  url = {https://doi.org/10.1016/j.compag.2026.112771}
+}
+```
